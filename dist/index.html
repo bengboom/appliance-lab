@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>家电解剖室 · 3D 交互百科</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="logo"><svg width="37" height="40" viewBox="0 0 40 42" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2.5"><path d="M20 2 37 11 20 20 3 11Z" fill="#53f0d1" fill-opacity=".2"/><path d="M3 17 20 26 37 17M3 24 20 33 37 24M3 11V31L20 40 37 31V11M20 20V40"/></svg><div>家电解剖室<small>APPLIANCE LAB</small></div></div>
+<nav id="nav"></nav><button id="help" title="操作与资料" aria-label="操作与资料"></button></header>
+<main><section id="stage">
+<div id="viewport" tabindex="0" aria-label="交互模型，方向键旋转，加减键缩放，按 0 复位"></div>
+<div id="top"><h1 id="heading"></h1><div id="views" class="segment"></div></div>
+<div id="controls"></div>
+<div id="pins"><svg id="lines" width="100%" height="100%"></svg><div id="names"></div></div>
+<div id="tools"></div>
+<div id="low"><div id="legend"></div><div id="dock"><button id="play"></button><i></i><div id="styles"></div><i></i><button id="auto" title="自动旋转" aria-label="自动旋转"></button></div><div id="hint"></div></div>
+<div id="error" hidden>当前浏览器没有启用 WebGL 2。请打开硬件加速或换用支持 WebGL 2 的浏览器。仍可使用右侧实验与部件目录。</div></section>
+<aside><div id="info"><div class="row"><span class="cap" id="partcap"></span><div class="choose"><select id="parts" aria-label="部件目录"></select><span id="list"></span></div></div>
+<h2 id="partname"></h2><p id="desc"></p><div id="graphic"></div></div>
+<div id="lab"></div></aside></main>
+<dialog id="modal"><button id="close" aria-label="关闭">×</button><h2>探索家电内部</h2><p>拖动旋转，滚轮或双指缩放。右键拖动或双指平移。点击模型或标注查看部件，部件目录里还可以切换到被遮挡的零件。</p>
+<p>切换到「拆解」可分开观察零件，水滴和气流在这个视图中会暂停显示。「侧剖」展示壁挂机的横截面。按空格暂停，方向键旋转，数字 0 复位。</p>
+<h3>模型范围</h3><p>这是典型结构的教学示意。尺寸、管路走向、排水坡度和运动速度经过简化，实际机型可能采用不同的接水盘、节流装置和风道。实验采用给定的理想条件，不能用于故障诊断或拆机。</p>
+<h3>延伸阅读</h3>
+<a href="https://patents.google.com/patent/EP2208946B1/en" target="_blank" rel="noopener">壁挂机的前后接水盘与贯流风轮 · EP2208946B1</a>
+<a href="https://www.weather.gov/arx/why_dewpoint_vs_humidity" target="_blank" rel="noopener">空气湿度与露点 · 美国国家气象局</a>
+<a href="https://na.industrial.panasonic.com/complete-guide-rotary-compressors" target="_blank" rel="noopener">滚动转子压缩机 · 松下工业</a>
+<a href="https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/87812.pdf" target="_blank" rel="noopener">热泵与换向阀 · 美国能源部</a>
+<a href="https://www1.eere.energy.gov/buildings/appliance_standards/pdfs/refrig_finalrule_tsd.pdf" target="_blank" rel="noopener">冰箱制冷与化霜 · 美国能源部</a>
+</dialog>
+<script src="lab.js"></script></body></html>
